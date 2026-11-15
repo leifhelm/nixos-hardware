@@ -19,14 +19,14 @@ let
       args
       // rec {
         version = "${modDirVersion}-mnt-reform";
-        modDirVersion = "7.3.1";
+        modDirVersion = "7.3.3";
 
         src = fetchFromGitLab {
           domain = "source.mnt.re";
           owner = "reform";
           repo = "linux";
-          rev = "3ce07a06f48ba961df98ad5593e94c1d6c7be86e";
-          hash = "sha256-ggbzWxC6osZaiHUb2vL8Q5AfSNIE9J1Yem9Ulc/haLQ=";
+          rev = "144b4a6e03423f487b7c2d56d1df981973436775";
+          hash = "sha256-y6bb/LEwYiJyqOT/OSsKR33jBXYUYibvcBwXvI0uc2o=";
         };
 
         structuredExtraConfig = with lib.kernel; {
